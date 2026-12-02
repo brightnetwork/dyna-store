@@ -20,6 +20,7 @@ mypy = "^1.9.0"
 pytest = "^8.1.1"
 pyright = "^1.1.355"
 pytest-cov = "^4.1.0"
+ty = "1.0.0"
 
 [build-system]
 requires = ["poetry-core"]
@@ -40,3 +41,10 @@ pythonpath = "."
 
 [tool.pyright]
 strict = ["dyna_store/*.py"]
+
+[tool.ty.rules]
+# mypy and pyright still run in CI and need these comments
+unused-type-ignore-comment = "ignore"
+
+[tool.ty.terminal]
+error-on-warning = true
