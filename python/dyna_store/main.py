@@ -81,10 +81,10 @@ class DynaStore:
     def init(self) -> None:
         pass
 
-    def save_metadata(self, _metadata: Metadata) -> MetadataId:
+    def save_metadata(self, metadata: Metadata, /) -> MetadataId:
         raise NotImplementedError
 
-    def load_metadata(self, _id: MetadataId) -> Metadata:
+    def load_metadata(self, id_: MetadataId, /) -> Metadata:
         raise NotImplementedError
 
     def parse_id(self, id_: Id) -> tuple[MetadataId, DynamicData]:
