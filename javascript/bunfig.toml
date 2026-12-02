@@ -1,0 +1,6 @@
+[install]
+# Only resolve versions published at least 7 days ago, like Dependabot's
+# cooldown. In seconds: bun < 1.4.4 rejects "7d". Frozen installs use the
+# lockfile as is. For a fresher security fix:
+#   bun add <pkg>@<ver> --minimum-release-age 0
+minimumReleaseAge = 604800
