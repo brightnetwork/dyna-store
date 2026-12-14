@@ -18,3 +18,23 @@ updates:
         applies-to: security-updates
         patterns:
           - "*"
+
+  - package-ecosystem: "pip"
+    directory: "/python"
+    open-pull-requests-limit: 3
+    schedule:
+      interval: "monthly"
+    cooldown:
+      default-days: 7
+    groups:
+      version-updates:
+        applies-to: version-updates
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      security-updates:
+        applies-to: security-updates
+        patterns:
+          - "*"
